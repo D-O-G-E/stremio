@@ -1,5 +1,125 @@
 [
   {
+    "id": "tt40619917",
+    "type": "series",
+    "name": "Brexit: A Very British Civil War",
+    "year": "2026",
+    "list": "Norma Percy",
+    "note": "Percy's newest: the Brexit years from the 2016 referendum to the withdrawal deal, told by the ministers, negotiators and EU leaders in the room. Two parts."
+  },
+  {
+    "id": "tt36769470",
+    "type": "series",
+    "name": "Live Aid: When Rock 'n' Roll Took on the World",
+    "year": "2025",
+    "list": "Norma Percy",
+    "note": "Percy with Angus Macqueen on how Live Aid collided with famine politics in Ethiopia, with Geldof, aid officials and the politicians who dealt with it."
+  },
+  {
+    "id": "tt35931200",
+    "type": "series",
+    "name": "Israel and the Palestinians: The Road to 7th October",
+    "year": "2025",
+    "list": "Norma Percy",
+    "note": "Percy's third Middle East cycle: the decades of failed diplomacy leading up to 7 October, told by Israeli, Palestinian and American leaders."
+  },
+  {
+    "id": "tt2954178",
+    "type": "series",
+    "name": "The Iraq War",
+    "year": "2013",
+    "list": "Norma Percy",
+    "note": "Blair, Powell, Rumsfeld's people, Iraqi politicians and generals on the road to the 2003 invasion and the occupation that followed. Three parts."
+  },
+  {
+    "id": "tt2131951",
+    "type": "series",
+    "name": "Putin, Russia and the West",
+    "year": "2011",
+    "list": "Norma Percy",
+    "note": "The prequel to Putin vs the West: Putin's first decade, from Chechnya and 9/11 to Georgia, with his own officials and Western leaders on camera. Four parts."
+  },
+  {
+    "id": "tt1385208",
+    "type": "series",
+    "name": "Iran and the West",
+    "year": "2009",
+    "list": "Norma Percy",
+    "note": "Grierson-winning history of Iran's dealings with the West since 1979, from the hostage crisis to the nuclear standoff, with Iranian presidents and ministers. Three parts."
+  },
+  {
+    "id": "tt0815183",
+    "type": "series",
+    "name": "Israel and the Arabs: Elusive Peace",
+    "year": "2005",
+    "list": "Norma Percy",
+    "note": "Picks up where The 50 Years War ends: Camp David 2000, the Second Intifada and Arafat's last years, told by Clinton, Barak and Palestinian negotiators."
+  },
+  {
+    "id": "tt0308221",
+    "type": "movie",
+    "name": "Endgame in Ireland",
+    "year": "2001",
+    "list": "Norma Percy",
+    "note": "The Northern Ireland peace process from the inside: Adams, McGuinness, Trimble, Major, Blair and Clinton's people on how the Good Friday Agreement was made."
+  },
+  {
+    "id": "tt1729600",
+    "type": "series",
+    "name": "The Fall of Milosevic",
+    "year": "2001",
+    "list": "Norma Percy",
+    "note": "Sequel to The Death of Yugoslavia: Kosovo, the NATO bombing and the street revolt that toppled Milošević, with the diplomats and generals involved."
+  },
+  {
+    "id": "tt0204782",
+    "type": "series",
+    "name": "The 50 Years War: Israel and the Arabs",
+    "year": "1998",
+    "list": "Norma Percy",
+    "note": "The classic six-part history of the Arab-Israeli conflict from 1948 to the 1990s, with almost every surviving leader interviewed."
+  },
+  {
+    "id": "tt0192774",
+    "type": "series",
+    "name": "Watergate",
+    "year": "1994",
+    "list": "Norma Percy",
+    "note": "Emmy-winning five-part account of the scandal told by the Nixon men themselves, Haldeman's aides, Dean, Liddy and the prosecutors."
+  },
+  {
+    "id": "tt0204980",
+    "type": "movie",
+    "name": "Countdown to War",
+    "year": "1989",
+    "list": "Norma Percy",
+    "note": "Percy's Granada drama-documentary on the last weeks before WWII, reconstructing the diplomacy of 1939 from the record (Ian McKellen as Hitler)."
+  },
+  {
+    "id": "tt0343465",
+    "type": "movie",
+    "name": "Breakthrough at Reykjavik",
+    "year": "1987",
+    "list": "Norma Percy",
+    "note": "Granada's reconstruction of the 1986 Reagan-Gorbachev summit, built from interviews with the officials who were there. A forerunner of the Percy method."
+  },
+  {
+    "id": "tt1658557",
+    "type": "series",
+    "name": "End of Empire",
+    "year": "1985",
+    "list": "Norma Percy",
+    "note": "Granada's 14-part series on decolonisation, from India and Palestine to Kenya, Suez and Rhodesia, with the British officials and independence leaders. Percy produced it."
+  },
+  {
+    "id": "tt0094416",
+    "type": "series",
+    "name": "American Experience",
+    "year": "1988",
+    "list": "Norma Percy",
+    "note": "Watch the episode \"Nixon's China Game\" (2000), which Norma Percy produced: how Nixon and Kissinger engineered the 1972 opening to Mao's China."
+  },
+  {
     "id": "tt0283181",
     "type": "series",
     "name": "The Death of Yugoslavia",

@@ -1,6 +1,60 @@
 {
   "metas": [
     {
+      "id": "tt0085809",
+      "type": "movie",
+      "name": "Koyaanisqatsi",
+      "poster": "https://images.metahub.space/poster/medium/tt0085809/img",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "description": "No dialogue, just industrial civilization speeding up to a Philip Glass score. The title is a Hopi word for life out of balance; the best single image of a 'hot' society."
+    },
+    {
+      "id": "tt0084628",
+      "type": "movie",
+      "name": "Sans Soleil",
+      "poster": "https://images.metahub.space/poster/medium/tt0084628/img",
+      "posterShape": "poster",
+      "releaseInfo": "1983",
+      "description": "Chris Marker's essay film on how different cultures live in time and memory, drifting between Japan and Guinea-Bissau."
+    },
+    {
+      "id": "tt4285496",
+      "type": "movie",
+      "name": "Embrace of the Serpent",
+      "poster": "https://images.metahub.space/poster/medium/tt4285496/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "description": "An Amazonian shaman meets two Western explorers decades apart. A fiction film about what contact with a hot society does to a cold one."
+    },
+    {
+      "id": "tt1320186",
+      "type": "movie",
+      "name": "Claude Lévi-Strauss par lui-même",
+      "poster": "https://images.metahub.space/poster/medium/tt1320186/img",
+      "posterShape": "poster",
+      "releaseInfo": "2008",
+      "description": "Lévi-Strauss in his own words, assembled from decades of interviews. The clearest way in to the thinker behind the hot/cold distinction."
+    },
+    {
+      "id": "tt8350796",
+      "type": "movie",
+      "name": "Hyperstition",
+      "poster": "https://images.metahub.space/poster/medium/tt8350796/img",
+      "posterShape": "poster",
+      "releaseInfo": "2015",
+      "description": "Christopher Roth and Armen Avanessian's film on time, narrative and accelerating capitalism, with Nick Land, Meillassoux, Negarestani and others on screen. Dense and strange."
+    },
+    {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Blade Runner",
+      "poster": "https://images.metahub.space/poster/medium/tt0083658/img",
+      "posterShape": "poster",
+      "releaseInfo": "1982",
+      "description": "Land's 1990s essays draw on it directly, alongside The Terminator (already in the list): a primary source for his imagery of capital and machines."
+    },
+    {
       "id": "tt0308221",
       "type": "movie",
       "name": "Endgame in Ireland",
